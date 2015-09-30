@@ -2,8 +2,8 @@ This is a working document which explains our data architecture between [OPQView
 
 Data from our backend (OPQHub) is generally going to be noisy and non-intuitive for the average user. The backend is responsible for creating digestible data products for the front end to consume. The following is a list of data objects and roles we see playing a part in our data design between these two components.
 
-OPQView DB Model
-	BoxEventType (enum type)
+###OPQView DB Model
+####BoxEventType (enum type)
 * temp interruption
 * sag / under-voltage
 * swell / overvoltage
@@ -12,16 +12,16 @@ OPQView DB Model
 * noise
 * harmonic
 
-Group
+####Group
 * Some sort of composite collections of boxes
 * Recursively layered
 * Group level access control vs box level access group
 * Group level events
 
-GridEventType
+####GridEventType
 * long-term outage
 
-BoxEvent
+####BoxEvent
 * access modifier?
 * timestamp
 * Box
@@ -30,7 +30,7 @@ BoxEvent
 * value
 * data
 
-Box
+####Box
 * id
 * deviceId
 * createdOn
@@ -40,19 +40,19 @@ Box
 * last seen
 * BoxEvents
 
-BoxMessage
+####BoxMessage
 * id
 * deviceId
 * timestamp
 * message
 * active
 
-GridEvent
+####GridEvent
 * id
 * BoxEvents
 * GridEventType
 
-User
+####User
 * auth (What's the best way of doing this? where does this get stored)
 * createdOn
 * e-mail
