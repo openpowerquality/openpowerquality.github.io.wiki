@@ -32,6 +32,7 @@ BoxEvent
 
 Box
 * id
+* deviceId
 * createdOn
 * secretKey
 * location (lat/lng)
