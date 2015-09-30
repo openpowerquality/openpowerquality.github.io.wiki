@@ -4,56 +4,57 @@ Data from our backend (OPQHub) is generally going to be noisy and non-intuitive 
 
 OPQView DB Model
 	BoxEventType (enum type)
-		* temp interruption
-		* sag / under-voltage
-		* swell / overvoltage
-		* transient / impulse / spike
-		* notch
-		* noise
-		* harmonic
+* temp interruption
+* sag / under-voltage
+* swell / overvoltage
+* transient / impulse / spike
+* notch
+* noise
+* harmonic
 
-	Group
-	  * Some sort of composite collections of boxes
-		* Recursively layered
-		* Group level access control vs box level access group
-		* Group level events
+Group
+* Some sort of composite collections of boxes
+* Recursively layered
+* Group level access control vs box level access group
+* Group level events
 
-	GridEventType
-		* long-term outage
+GridEventType
+* long-term outage
 
-	BoxEvent
-		* access modifier?
-		* timestamp
-		* Box
-		* duration
-		* BoxEventType
-		* value
-		* data
+BoxEvent
+* access modifier?
+* timestamp
+* Box
+* duration
+* BoxEventType
+* value
+* data
 
-	Box
-		* id
-		* createdOn
-		* secretKey
-		* location (lat/lng)
-		* access modifier
-		* last seen
-		* BoxEvents
+Box
+* id
+* createdOn
+* secretKey
+* location (lat/lng)
+* access modifier
+* last seen
+* BoxEvents
 
-	BoxMessage
-		* id
-		* timestamp
-		* message
-		* active
+BoxMessage
+* id
+* deviceId
+* timestamp
+* message
+* active
 
-	GridEvent
-		* id
-		* BoxEvents
-		* GridEventType
+GridEvent
+* id
+* BoxEvents
+* GridEventType
 
-	User
-		* auth (What's the best way of doing this? where does this get stored)
-		* createdOn
-		* e-mail
-		* slack endpoint
-		* owned OPQBoxes
-		* subscribed OBQBoxes
+User
+* auth (What's the best way of doing this? where does this get stored)
+* createdOn
+* e-mail
+* slack endpoint
+* owned OPQBoxes
+* subscribed OBQBoxes
