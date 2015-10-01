@@ -98,47 +98,22 @@ These collections take an array of access modifiers. The possible combinations a
 * subscription_requests: lists(subscription_request.oid)
 * messages: list(box_message.oid)
 
+#### group
+* _id: oid
+* access_modifiers: list(access_modifier)
+* group_name: string
+* boxes: list(box.oid)
+* groups: list(group.oid)
+* owners: list(opq_user.oid)
+* subscribers: list(opq_user.oid)
+* created_on: date
+* updated_on: date
 
-
-
-####GridEventType
-* long-term outage
-
-####BoxEvent
-* access modifier?
-* timestamp
-* Box
-* duration
-* BoxEventType
-* value
-* data
-
-####Box
-* id
-* deviceId
-* createdOn
-* secretKey
-* location (lat/lng)
-* access modifier
-* last seen
-* BoxEvents
-
-####BoxMessage
-* id
-* deviceId
-* timestamp
-* message
-* active
-
-####GridEvent
-* id
-* BoxEvents
-* GridEventType
-
-####User
-* auth (What's the best way of doing this? where does this get stored)
-* createdOn
-* e-mail
-* slack endpoint
-* owned OPQBoxes
-* subscribed OBQBoxes
+#### subscription_request
+* _id: oid
+* requestee: opq_user.oid
+* request_type: request_type
+* resource: opq_box.oid | group.oid
+* status: subscription_request_status
+* created_on: date
+* updated_on: date
