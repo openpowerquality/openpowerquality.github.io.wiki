@@ -11,12 +11,14 @@
   * With `email` = "[a..j]@a.com"
 
 3. For each `box`, choose a random owner
+
 4. For each `opq_user`, choose randomly other boxes to subscribe to that that user doesn't already own
   * Check `access_modifier`s of said box, if it's `PUBLIC`, then subscribe
   * If it's `SUBSCRIBE`, send a `subscription_request`
   * Provide a random status for `subscription_request`. One of `PENDING`, `APPROVED`, or `DENIED`
   * If the `subscription_request` is approved, go ahead and subscribe
   * If the `subscription_request` is pending or denied, do not subscribe
+
 5. For each device, generate 50-150 events over time period
   * Each event for that device will take place after device was created
   * Events will be sorted by timestamp for each device when inserted into device document
