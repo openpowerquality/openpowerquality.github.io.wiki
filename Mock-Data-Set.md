@@ -1,6 +1,7 @@
 ### 0.1 - initial mock data set (time period, two months 07/30/15 01:00:00 to 09/30/15 01:00:00)
 
-[Download]()
+* [Download](https://drive.google.com/file/d/0B61YqR4iGpb2dXR4blBTOTdZZ1U/view?usp=sharing)
+* [Source](https://github.com/openpowerquality/opqhub2/tree/master/mongo/mock)
 
 1. Create 30 `box` documents
   * With `device_id` = 0 <= `device_id` < 30
